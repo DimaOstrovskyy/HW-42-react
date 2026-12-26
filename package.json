@@ -1,0 +1,12 @@
+{
+  "name": "house-ts",
+  "private": true,
+  "scripts": {
+    "build": "tsc",
+    "watch": "tsc -w",
+    "start": "npm run build && node dist/index.js"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}
